@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<!--
+Author: Brahian Maidana
+Date: 12/02/2025
+-->
+<html lang="en">
+<head>
+    <title>Otter's First - Join us</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styleSheets/main.css">
+    <link rel="stylesheet" href="styleSheets/joinus.css">
+</head>
+
+<body>
+    <header>
+        <h1>Otter's First</h1>
+        <nav>
+            <a href="./index.html">Main Page</a> &#124;
+            <a href="./mychoice.html">Meet the Otters</a> &#124;
+            <a href="./joinus.html">Join Us</a> &#124;
+            <a href="./contacts.html">Contact Us</a> &#124;
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Join the Otter Army!</h2>
+            <p>Become a member and receive wildlife updates, news, and fun otter facts!</p>
+            <form action="http://itins3.madisoncollege.edu/echo.php" method="post">
+                <!-- text input -->
+                <div class="fullName">
+                    <label for="fullName">Full Name:</label>
+                    <input type="text" id="fullName" name="fullName" required>
+                </div>
+
+                <!-- email with regex -->
+                <div class="email">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required pattern="[^@\s]+@[^@\s]+\.[^@\s]+$" title="Please enter a valid email address.">
+                </div>
+
+                <!-- phone with regex -->
+                <div class="phone">
+                    <label for="phone">Phone Number:</label>
+                    <input type="text" id="phone" name="phone" pattern="^[0-9]{3}-[0-9]{3}-[0-9]{4}$" title="Format must be 123-456-7890">
+                </div>
+
+                <!-- radio buttons -->
+                <fieldset>
+                    <legend>Membership type</legend>
+                    <div>
+                        <input type="radio" id="free" name="membership" value="Free" required>
+                        <label for="free">Free Member</label>
+                    </div>
+
+                    <div>
+                        <input type="radio" id="supporter" name="membership" value="Supporter">
+                        <label for="supporter">Supporting Member</label>
+                    </div>
+
+                    <div>
+                        <input type="radio" id="vip" name="membership" value="VIP">
+                        <label for="vip">VIP Member</label>
+                    </div>
+                </fieldset>
+
+                <!-- CHECKBOXES -->
+                <fieldset>
+                    <legend>What are you interested in?</legend>
+
+                    <div>
+                        <input type="checkbox" id="helping-otters" name="interests_helping" value="helping-otters">
+                        <label for="helping-otters">Helping Otters</label>
+                    </div>
+
+                    <div>
+                        <input type="checkbox" id="news" name="interests_news" value="Wildlife News">
+                        <label for="news">Wildlife News</label>
+                    </div>
+
+                    <div>
+                        <input type="checkbox" id="events" name="interests_events" value="Events & Volunteering">
+                        <label for="events">Events & Volunteering</label>
+                    </div>
+                </fieldset>
+
+                <!-- DROPDOWN -->
+                <div class="contact-pref">
+                    <label for="contactPref">Preferred Contact Method:</label>
+                    <select id="contactPref" name="contactPref">
+                        <option value="email">Email</option>
+                        <option value="text">Text Message</option>
+                        <option value="newsletter">Newsletter Only</option>
+                    </select>
+                </div>
+
+                <div class="submit">
+                    <input type="submit" value="Join Now">
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <a href="contacts.html">Hours And Locations</a>
+        <address>
+            Developed by: <a href ="mailto:bdmaidana@madisoncollege.edu">bdmaidana@madisoncollege.edu</a>
+        </address>
+        <p>
+        &copy; 2025 Otter's First Wildlife. all rights reserved.
+        </p>
+    </footer>
+</body>
+</html>

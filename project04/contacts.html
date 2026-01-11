@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<!--
+Author: Brahian Maidana
+Date: 12/02/2025
+-->
+<html lang="en">
+<head>
+    <title>Otter's First - contacts</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styleSheets/main.css">
+    <link rel="stylesheet" href="styleSheets/contacts.css">
+</head>
+
+<body>
+    <header>
+        <h1>Otter's First</h1>
+        <nav>
+            <a href="./index.html">Main Page</a> &#124;
+            <a href="./mychoice.html">Meet the Otters</a> &#124;
+            <a href="./joinus.html">Join Us</a> &#124;
+            <a href="./contacts.html">Contact Us</a> &#124;
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2 class="contacts">Contact us</h2>
+            <p>Have questions about otters, wildlife safety, or membership?</p>
+            <p>Use the form below or reach out anytime!</p>
+        </section>
+
+        <!-- Hours Table -->
+        <section>
+            <h2>Hours of Operation</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Day</th>
+                        <th>Hours</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Monday - Friday</td>
+                        <td>9:00 AM - 6:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Saturday</td>
+                        <td>10:00 AM - 2:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Sunday</td>
+                        <td>Closed</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Contact Form -->
+        <section>
+            <h2>Send Us a Message</h2>
+
+            <form action="http://itins3.madisoncollege.edu/echo.php" method="post">
+
+                <!-- Name Input -->
+                <div class="form-row">
+                    <label for="name">Your Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <!-- Email Input with Regex -->
+                <div class="form-row">
+                    <label for="email">Email:</label>
+                    <input type="email"
+                        id="email"
+                        name="email"
+                        required
+                        pattern="^[^@\s]+@[^@\s]+\.[^@\s]+$"
+                        title="Please enter a valid email address.">
+                </div>
+
+                <!-- Phone Input with Regex-->
+                <div class="form-row">
+                    <label for="phone">Phone:</label>
+                    <input type="text"
+                        id="phone"
+                        name="phone"
+                        pattern="^[0-9]{3}-[0-9]{3}-[0-9]{4}$"
+                        title="Format must be 123-456-7890">
+                </div>
+
+                <!-- Subject Input -->
+                <div class="form-row">
+                    <label for="subject">Subject:</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+
+                <!-- Message Input -->
+                <div class="form-row">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="form-row">
+                    <input type="submit" value="Send Message">
+                </div>
+
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <a href="contacts.html">Hours And Locations</a>
+        <address>
+            Developed by: <a href ="mailto:bdmaidana@madisoncollege.edu">bdmaidana@madisoncollege.edu</a>
+        </address>
+        <p>
+        &copy; 2025 Otter's First Wildlife. all rights reserved.
+        </p>
+    </footer>
+</body>
+</html>

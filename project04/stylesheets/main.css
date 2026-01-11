@@ -1,0 +1,90 @@
+/* 
+Brahian Maidana
+12/08/2025
+*/
+
+body {
+    background: linear-gradient(to bottom, #fdfcfc, grey);
+    font-family: sans-serif;
+    margin: 0;
+}
+
+main {
+    width: 90%;
+    max-width: 960px;
+    margin: 2px auto;
+    padding: 1rem;
+}
+
+header {
+    background: linear-gradient(to right, #000000, #2b1e5e);
+    box-shadow: 0 8px 12px gray;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 20px 0;
+    border-top: #f20004 15px solid;
+    border-bottom: #f20004 15px solid;
+}
+
+h1 {
+    color: #FFFFFF;
+    font-weight: normal;
+    letter-spacing: 0.4rem;
+}
+
+nav {
+    text-align: center;
+    margin-top: 0.5rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: #103b9f;
+    padding: 0.25rem 0.5rem;
+}
+
+a {color: blue;}
+a:hover {color: red;}
+nav a:hover {color: #d16e30;}
+nav a:visited {color: #4c00ff;}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+footer {
+    text-align: center;
+    font-size: 0.9rem;
+    padding: 0.75rem 1rem 1rem;
+    background: linear-gradient(to right, #0d0b0b, rgb(159, 138, 19));
+    color: #D6CBC0;
+    border-top: #ff0000 5px solid;
+}
+
+/* MEDIA */
+@media screen and (max-width: 40em) {
+    header {padding: 10px 0;}
+
+    h1 {
+        font-size: 1.4rem;
+        letter-spacing: 0.15rem;
+    }
+
+    main {
+        width: 100%;
+        margin: 0;
+        padding: 0.75rem;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 0.25rem;
+        padding: 0.4rem 0.6rem;
+        font-size: 0.95rem;
+    }
+
+    footer {font-size: 0.8rem;}
+}

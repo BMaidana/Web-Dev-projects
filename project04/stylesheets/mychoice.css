@@ -1,0 +1,19 @@
+.float-image {
+    float: left;
+    margin: 0 1rem 1rem 0;
+    max-width: 40%;
+    border-radius: 8px;
+}
+
+main p {
+    line-height: 1.6;
+}
+
+@media screen and (max-width: 40em) {
+    .float-image {
+        float: none;
+        max-width: 80%;
+        margin: 0 auto 1rem auto;
+        display: block;
+    }
+}
