@@ -1,0 +1,70 @@
+/*
+    Brahian Maidana
+    Tue/Thur
+    10/03/2025
+*/
+
+body {
+    font-family: sans-serif;
+    margin: 0;
+}
+
+main {
+    width: 55%;
+    margin: 2px auto;
+}
+
+header {
+    background-color: #2E1B11;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 20px 0;
+    border-top: #ED4749 15px solid;
+    border-bottom: #ED4749 15px solid;
+}
+
+.logo {width: 250px;}
+
+h1 {
+    color: #FFFFFF;
+    font-weight: normal;
+    letter-spacing: 20px;
+}
+
+h2 {color: #ED4749;}
+
+a:link {
+    text-decoration: none;
+    color: #709F10;
+}
+
+a:visited {color: #A87B50;}
+
+a:hover {color: #ED4749;}
+
+nav a:visited {color: #A87B50;}
+
+nav a:hover {color: #C39F89;}
+
+.back-to-top {
+    width: 50px;
+}
+
+footer {
+    padding: 0px 15px 15px;
+    background-color: #2E1B11;
+    color: #D6CBC0;
+    border-top: #ED4749 5px solid;
+}
+address {text-align: right;}
+
+.hours-and-locations {
+    background-color: #FFFFFF;
+    padding: 15px;
+    border: #A87B50 4px solid;
+    border-radius: 15px;
+}
+
+.hours-and-locations:hover {
+    border-color: #ED4749;
+}

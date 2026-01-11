@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<!--
+    Author: Brahian Maidana
+    Date: 09/16/2025
+-->
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="stylesheets/main.css">
+    <link rel="stylesheet" href="stylesheets/club.css">
+    <title>Join our Coffee Club</title>
+    <meta charset="UTF-8">
+</head>
+
+<body>
+
+    <header>
+        <img src="images/crownCoffeeLogo_white.png" class="logo" alt="Crown Coffee Logo">
+        <h1>Join Our Coffee Club</h1>
+        <nav>
+            <a href="index.html">Home</a>&bull;
+            <a href="coffee.html">Our Coffee</a>&bull;
+            <a href="coffeeGuide.html">Coffee Guide</a>&bull;
+            <a href="menu.html">Menu</a>&bull;
+            <a href="club.html">Club</a>&bull;
+            <a href="contact.html">Contact</a>&bull;
+            <a href="recipes.html">Fun Recipes</a>
+            
+        </nav>
+    </header>
+
+    <main>
+        <section>
+        <h2>Crown Coffee Subscription</h2>
+        <p>Prefer to enjoy your coffee at home? No problem! Sign up for our Coffee Club and get the best coffee delivered right to your door.</p>
+        </section>
+        <p>an asterisk denotes a required field.</p>
+        <form action="http://itins3.madisoncollege.edu/echo.php" method="post" >
+            <!-- start of form "asterisk starts here" -->
+            <label for="name">*Name</label>
+            <input type="text" id="name" name="name" required><br>
+
+            <label for="email">*Email</label>
+            <input type="email" id="email" name="email" required><br>
+
+            <label for="password">*password</label>
+            <input type="password" id="password" name="password" required><br>
+
+            <!-- selecting type of beans -->
+            <label for="type-of-bean">Type of Bean</label>
+            <select name="type-of-bean" id="type-of-bean">
+                <option value="grounds">Grounds</option>
+                <option value="whole">Whole</option>
+                <option value="rounds">Rounds</option>
+            </select><br><br>
+
+            <!-- regular or decaf radio selection -->
+            <fieldset>
+                <legend>Regular or Decaf?</legend>
+                <input type="radio" id="regular" value="regular" name="coffee-type" checked>
+                <label for="regular">Regular</label>
+
+                <input type="radio" id="decaf" value="decaf" name="coffee-type">
+                <label for="decaf">Decaf</label>
+            </fieldset><br><br>
+
+            <!-- checkbox type of roast -->
+            <fieldset>
+                <legend>Type of Roast</legend>
+
+                <input type="checkbox" id="highlander-grogg" name="type-of-roast" value="highlander-grogg">
+                <label for="highlander-grogg">Highlander Grogg</label><br>
+
+                <input type="checkbox" id="cinnamon-swirl" name="cinnamon-swirl" value="cinnamon-swirl">
+                <label for="cinnamon-swirl">Cinnamon Swirl</label><br>
+
+                <input type="checkbox" id="hazelnut-cream" name="hazelnut-cream" value="hazelnut-cream">
+                <label for="hazelnut-cream">Hazelnut Cream</label><br>
+
+                <input type="checkbox" id="french-vanilla" name="french-vanilla" value="french-vanilla">
+                <label for="french-vanilla">French Vanilla</label><br>
+
+                <input type="checkbox" id="blueberry-nut" name="blueberry-nut" value="blueberry-nut">
+                <label for="blueberry-nut">Blueberry Nut</label><br>
+
+                <input type="checkbox" id="banana-caramel" name="banana-caramel" value="banana-caramel">
+                <label for="banana-caramel">Banana Caramel</label><br>
+
+                <input type="checkbox" id="chocolate-cherry" name="chocolate-cherry" value="chocolate-cherry">
+                <label for="chocolate-cherry">Chocolate Cherry</label><br>
+
+                <input type="checkbox" id="english-toffee" name="english-toffee" value="english-toffee">
+                <label for="english-toffee">English Toffee</label><br>
+
+                <input type="checkbox" id="vanilla-raspberry" name="vanilla-raspberry" value="vanilla-raspberry">
+                <label for="vanilla-raspberry">Vanilla Raspberry</label><br>
+            </fieldset><br><br>
+
+            <!-- additional comments text area-->
+            <label for="additional-comments">Additional Comments</label><br>
+            <textarea name="additional-comments" id="additional-comments" placeholder="Enter text here..."></textarea>
+            <br><br>
+
+            <div id="submit-button">
+                <input type="submit" value="Order Now">
+                <input type="reset" value="Clear Form">
+            </div>
+        </form>
+    </main>
+
+    <footer>
+        <a href="contact.html" class="hours-and-locations">Hours And Locations</a>
+        <address>
+            Developed by: <a href ="mailto:bdmaidana@madisoncollege.edu">bdmaidana@madisoncollege.edu</a>
+        </address>
+    </footer>
+</body>
+</html>

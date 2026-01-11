@@ -1,0 +1,27 @@
+/* 
+Brahian Maidana
+11/30/2025
+*/
+
+.americano, .caffe-latte, .caffe-mocha, .cappuccino, .espresso, .esspresso-con-panna, .flat-white, .macchiato {
+    float: left;
+    margin-right: 20px;
+}
+
+p {margin-top: 20px;}
+
+article {
+    width: 100%;
+    float: left;
+    padding: 1em;
+    margin: 1em 0;
+    border-radius: 20px;
+    box-shadow: #000000 0 0 15px 4px;
+}
+
+/*
+I had to move my “Back to Top” link inside the <main> element so that it would appear underneath my article content. When the link was placed outside of <main>, it shifted all the way to the left side of the page. Also  it appeared at the very top right instead of below the articles without the clear property and the {display: block;}.
+
+My question is: why does the link jump to the top-right of the page when it’s outside <main>? Is there a way to keep it outside of the <main> section but still have it display underneath the articles without it being on the left side of the page?
+*/
+footer {clear: left;}
